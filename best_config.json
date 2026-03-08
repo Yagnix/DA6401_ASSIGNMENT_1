@@ -1,0 +1,21 @@
+{
+  "dataset": "mnist",
+  "epochs": 15,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "optimizer": "adam",
+  "num_layers": 3,
+  "hidden_size": [128, 128, 128],
+  "activation": "relu",
+  "loss": "cross_entropy",
+  "weight_init": "xavier",
+  "weight_decay": 0.0,
+  "seed": 42,
+  "model_path": "src/best_model.npy",
+  "metrics_mnist_test": {
+    "accuracy": 0.9797,
+    "precision_macro": 0.9799,
+    "recall_macro": 0.9794,
+    "f1_macro": 0.9796
+  }
+}
