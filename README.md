@@ -1,3 +1,5 @@
+#Link to WandB reports - https://wandb.ai/ee23b053-indian-institute-of-technology-madras/da6401_assignment_1/reportlist
+
 # Assignment 1: Multi-Layer Perceptron for Image Classification
 
 ## Overview
@@ -20,3 +22,4 @@ For questions or issues, please contact the teaching staff or post on the course
 ---
 
 Good luck with your implementation!
+
